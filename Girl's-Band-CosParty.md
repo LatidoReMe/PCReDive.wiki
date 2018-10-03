@@ -2,20 +2,23 @@
 # Girl's Band CosParty
 a bandori.party contest presented with suzusparkle
 ***
-## About
-Something something about all this. Something something yea yea yea.
+Do you love to take on a persona, dressing up as someone you are not? Or do you get a thrill out of snapping beautiful photos of cosplayers? If so, this contest is perfect for you!
+
+Use your abilities to coordinate a wonderful BanG Dream! cosplay, and then get a beautiful shot of it for everyone else to see!
+
+Share your BanG Dream! cosplay photos with the rest of the community, and help hype everyone up for the costume-tastic times ahead!
 ## Dates
-October 15th ~ November ??? UTC
+October 10th ~ November 15 UTC
 ## \# of Winners
 There will be **2** winners overall!
 
-One person will win by having the most likes on their entry, while the other will win by being judged the best by our judging panel.
+One person will win by having the most likes on their entry, while the other will win by having the best marks from our judging panel.
 ## Prizes
 A Digital Piece by one of Circle’s Graphic Designers __OR__ your choice from our Physical Prize Pool
 
 ![An image here]() ![Another image here]()
 ## How To Enter
-To enter the contest, you must make an activity on this website [(Bandori.Party)](https://Bandori.Party) with at least **1** photo of a BanG! Dream themed cosplay with the **#Girl's Band CosParty** tag!
+To enter the contest, you must make a new activity on this website with at least **1** of your BanG! Dream themed cosplay photos that has the **#CosParty 2018** tag!
  
 If you don’t know how to make an activity like this, please check out [this section from our help page](https://bandori.party/help/Create-an-Activity/#how-to-post-an-activity) for guidance!
 # Frequently Asked Questions
@@ -36,7 +39,7 @@ Anything that you believe captures the essence of a certain character and is wor
 ### Q. What if my cosplay isn’t done before the deadline?
 If you believe that what you currently have still follows our definition of a cosplay, then you’re free to submit it! You’re allowed to edit your activity mid-contest too, so you can share your whole cosplay journey with us if you want. We and the rest of the community would love to see all that you’ve done, so feel free to post your WIPs too.
 ### Q. What type of photo is needed of the cosplay?
-Any appropriate photo of the cosplay being worn that wasn’t already used in a Circles contest is acceptable! You can shoot it with a macro, a long-focus lens, your phone, your tablet, kindle, etc. Any location will work for the photo, and we’ll allow you to moderate post-processing to your photo too! We want the integrity of the original photo to be intact, but feel free to add that extra little flair to make your photo truly shine.
+Any appropriate photo of the cosplay being worn that wasn’t already used on a Circles website or contest is acceptable! You can shoot it with a macro, a long-focus lens, your phone, your tablet, kindle, etc. Any location will work for the photo, and we’ll allow you to moderate post-processing to your photo too! We want the integrity of the original photo to be intact, but feel free to add that extra little flair to make your photo truly shine.
 ### Q. Am I allowed to showcase multiple cosplays?
 Of course! We suggest posting them in the same activity, but you’re free to make multiple entries as long as each features a separate cosplay.
 ### Q. How many prizes can I win overall?
