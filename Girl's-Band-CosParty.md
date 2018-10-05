@@ -15,8 +15,7 @@ There will be **2** winners overall!
 One person will win by having the most likes on their entry, while the other will win by having the best marks from our judging panel.
 ## Prizes
 A Digital Piece by one of Circle’s Graphic Designers __OR__ your choice from our Physical Prize Pool
-
-![An image here]() ![Another image here]()
+![One Half of Our Prizes](https://cdn.discordapp.com/attachments/295364444320694283/497208461591969792/IqWcjZM.jpg) ![The Other Half of Our Prizes](https://cdn.discordapp.com/attachments/295364444320694283/497384352750239744/IMG_20181004_072630.jpg)
 ## How To Enter
 To enter the contest, you must make a new activity on this website with at least **1** of your BanG! Dream themed cosplay photos that has the **#CosParty 2018** tag!
  
