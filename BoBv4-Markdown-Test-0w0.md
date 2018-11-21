@@ -1,4 +1,4 @@
-![Results Banner by VioletR](https://cdn.discordapp.com/attachments/320386676532707328/514911057576329247/unknown.png)
+![Results Banner by VioletR](https://pbs.twimg.com/media/DsjmIMXU0AA5zb3.jpg:large)
 # Battle of the Bands V4 Results
 The battles have been fought, the missions completed, and our counts are double-checked!
 
