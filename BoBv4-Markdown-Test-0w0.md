@@ -2,7 +2,7 @@
 # Battle of the Bands V4 Results
 The battles have been fought, the missions completed, and our counts are double-checked!
 
-🎈 The winning band of this BoB is Poppin'Party! 🎈
+🎈 The winning band of BoBv4 is **Poppin'Party**! 🎈
 
 Win or lose, we hope everyone had an absolute blast hanging out with everyone else! It's the community that makes these kind of things possible, so thank you to everyone who supported the event! 💕
 
