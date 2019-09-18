@@ -7,7 +7,7 @@ Do you enjoy the art of photography? Or do you just adore pics of cute merch? If
 Line up your shot, and capture a beautiful themed photo with some BanG Dream! merch in the frame. Upload it to our site, and let the rest of the community enjoy your art too!
 
 ## Dates
-September 20 ~ November 2
+September 20 ~ October 27  UTC
 
 ## How to Enter
 To enter the contest, you must make a new activity on this website with at least 1 themed photo containing BanG! Dream  merch and tag it [#bandorisnap](https://bandori.party/?c_tags=bandorisnap)!
