@@ -33,4 +33,4 @@ Your choice from our Physical Prize Pool OR Custom Digital Artwork by a Circles 
 
 ## Any Questions?
 
-If you have any inquiries, feel free to reply in the comments or contact us, and we’ll do our best to answer them!
+If you have any inquiries, feel free to reply in the comments or [contact us](https://bandori.party/about/#contact), and we’ll do our best to answer them!
