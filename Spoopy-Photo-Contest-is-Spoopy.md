@@ -1,5 +1,5 @@
 ![Ambi the name hhh](https://cdn.discordapp.com/attachments/320395482247462913/612728931358998616/unknown.png)
-# snAP! Girls Photo Party
+# SnaP! Girls Photo Party
 a bandori.party merch photography contest 
 ***
 Do you enjoy the art of photography? Or do you just adore pics of cute merch? If so, this contest is for you!
@@ -10,7 +10,7 @@ Line up your shot, and capture a beautiful themed photo with some BanG Dream! me
 September 20 ~ November 2
 
 ## How to Enter
-To enter the contest, you must make a new activity on this website with at least 1 themed photo containing BanG! Dream  merch and tag it [#snAP](https://bandori.party/?c_tags=snap!)!
+To enter the contest, you must make a new activity on this website with at least 1 themed photo containing BanG! Dream  merch and tag it [#bandorisnap](https://bandori.party/?c_tags=bandorisnap)!
 
 If you don’t know how to make an activity like this, please check out [our help page](https://bandori.party/help/Create-an-Activity/#how-to-post-an-activity) for guidance!
 
