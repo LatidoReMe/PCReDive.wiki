@@ -26,10 +26,12 @@ If you don’t know how to make an activity like this, please check out [our hel
 + The photos must be centered around one of the themes listed above
 + The photos may be edited as long as you do it yourself
 + Multiple entries are OK
-+ If you don't have merch, you can use homemade merch too! (Paper doll, plushie, etc.)
++ If you don't have merch, you can use homemade merch too! (Paper dolls, plushies, etc.)
 
 ## Prizes
-The winner for each theme will be eligible for a prize! While the "Memes" theme winner can only receive a custom digital artwork by a Circles designer, the rest of the winners will be allowed to choose between artwork or one of our physical prizes!
+The winner for each theme will be eligible for a prize!
+
+While the "Memes" theme winner can only receive a custom digital artwork by a Circles designer, the rest of the winners will be allowed to choose between artwork or one of our physical prizes!
 ![Preview of phyiscal prizes](https://cdn.discordapp.com/attachments/420070685151592459/627708644250877972/andmore.png)
 
 ## Any Questions?
